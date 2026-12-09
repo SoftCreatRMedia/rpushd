@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: cargo
     directory: /
+    versioning-strategy: lockfile-only
     schedule:
       interval: daily
     allow:
@@ -12,4 +13,6 @@ updates:
       cargo-patches:
         patterns:
           - '*'
+        update-types:
+          - patch
     open-pull-requests-limit: 1
