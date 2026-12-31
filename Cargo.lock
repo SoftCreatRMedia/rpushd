@@ -767,9 +767,9 @@ dependencies = [
 
 [[package]]
 name = "tokio"
-version = "1.51.7"
+version = "1.51.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e15237f89da3d11df641d3ddf5967315efa2d483fb5dbaad9e6de24f593324f2"
+checksum = "4b77ce53cd77e4c976b40538293515ed486eab2d84faa0f2e1a4cac20f1ddeb7"
 dependencies = [
  "bytes",
  "libc",
